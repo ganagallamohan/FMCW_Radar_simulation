@@ -1,0 +1,21 @@
+frame,detections,confirmed_tracks,tentative_tracks,rejected_detections,mean_cfar_snr_db,estimated_false_alarm_ratio,missed_track_count,environment_snr_db,mode,reason,bandwidth_hz,pfa,clutter_power,snr_db,changed
+1,8,0,8,0,27.814674636552276,0.0,0,15.0,TRACK,Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.,500000000.0,1e-05,0.01,15.0,False
+2,8,0,8,0,28.764831630641524,0.0,0,15.0,TRACK,Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.,500000000.0,1e-05,0.01,15.0,False
+3,8,0,8,0,28.372412621645402,0.0,0,15.0,TRACK,Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.,500000000.0,1e-05,0.01,15.0,False
+4,8,8,0,0,28.337336925026626,0.0,0,15.0,TRACK,Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.,500000000.0,1e-05,0.01,15.0,False
+5,8,8,0,0,27.965458444576388,0.0,0,15.0,TRACK,Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.,500000000.0,1e-05,0.01,15.0,False
+6,8,8,0,0,29.936599076657274,0.0,0,15.0,TRACK,Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.,500000000.0,1e-05,0.01,15.0,False
+7,8,8,0,0,28.73330851577429,0.0,0,15.0,TRACK,Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.,500000000.0,1e-05,0.01,15.0,False
+8,8,8,0,0,27.927081744590474,0.0,0,15.0,TRACK,Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.,500000000.0,1e-05,0.01,15.0,False
+9,8,8,0,0,27.74365477649578,0.0,0,15.0,TRACK,Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.,500000000.0,1e-05,0.01,15.0,False
+10,8,8,0,0,27.866287774240718,0.0,0,15.0,TRACK,Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.,500000000.0,1e-05,0.01,15.0,False
+11,8,8,0,0,28.551334559273478,0.0,0,15.0,TRACK,Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.,500000000.0,1e-05,0.01,15.0,False
+12,8,8,0,0,27.571502430804685,0.0,0,15.0,TRACK,Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.,500000000.0,1e-05,0.01,15.0,False
+13,8,8,0,0,27.963807770744857,0.0,0,15.0,TRACK,Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.,500000000.0,1e-05,0.01,15.0,False
+14,8,8,0,0,29.50139238940099,0.0,0,15.0,TRACK,Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.,500000000.0,1e-05,0.01,15.0,False
+15,8,8,0,0,28.134732086848654,0.0,0,15.0,TRACK,Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.,500000000.0,1e-05,0.01,15.0,False
+16,8,8,0,0,28.43111043174966,0.0,0,15.0,TRACK,Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.,500000000.0,1e-05,0.01,15.0,False
+17,8,8,0,0,27.27117764449681,0.0,0,15.0,TRACK,Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.,500000000.0,1e-05,0.01,15.0,False
+18,8,8,0,0,28.99444351430664,0.0,0,15.0,TRACK,Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.,500000000.0,1e-05,0.01,15.0,False
+19,8,8,0,0,29.551843996782274,0.0,0,15.0,TRACK,Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.,500000000.0,1e-05,0.01,15.0,False
+20,8,8,0,0,28.4692861516923,0.0,0,15.0,TRACK,Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.,500000000.0,1e-05,0.01,15.0,False

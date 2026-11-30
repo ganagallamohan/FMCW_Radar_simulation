@@ -1,0 +1,422 @@
+[
+  {
+    "metrics": {
+      "detections": 8,
+      "confirmed_tracks": 0,
+      "tentative_tracks": 8,
+      "rejected_detections": 0,
+      "mean_cfar_snr_db": 27.814674636552276,
+      "estimated_false_alarm_ratio": 0.0,
+      "missed_track_count": 0,
+      "environment_snr_db": 15.0
+    },
+    "decision": {
+      "mode": "TRACK",
+      "reason": "Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.",
+      "bandwidth_hz": 500000000.0,
+      "pfa": 1e-05,
+      "clutter_power": 0.01,
+      "snr_db": 15.0,
+      "changed": false
+    }
+  },
+  {
+    "metrics": {
+      "detections": 8,
+      "confirmed_tracks": 0,
+      "tentative_tracks": 8,
+      "rejected_detections": 0,
+      "mean_cfar_snr_db": 28.764831630641524,
+      "estimated_false_alarm_ratio": 0.0,
+      "missed_track_count": 0,
+      "environment_snr_db": 15.0
+    },
+    "decision": {
+      "mode": "TRACK",
+      "reason": "Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.",
+      "bandwidth_hz": 500000000.0,
+      "pfa": 1e-05,
+      "clutter_power": 0.01,
+      "snr_db": 15.0,
+      "changed": false
+    }
+  },
+  {
+    "metrics": {
+      "detections": 8,
+      "confirmed_tracks": 0,
+      "tentative_tracks": 8,
+      "rejected_detections": 0,
+      "mean_cfar_snr_db": 28.372412621645402,
+      "estimated_false_alarm_ratio": 0.0,
+      "missed_track_count": 0,
+      "environment_snr_db": 15.0
+    },
+    "decision": {
+      "mode": "TRACK",
+      "reason": "Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.",
+      "bandwidth_hz": 500000000.0,
+      "pfa": 1e-05,
+      "clutter_power": 0.01,
+      "snr_db": 15.0,
+      "changed": false
+    }
+  },
+  {
+    "metrics": {
+      "detections": 8,
+      "confirmed_tracks": 8,
+      "tentative_tracks": 0,
+      "rejected_detections": 0,
+      "mean_cfar_snr_db": 28.337336925026626,
+      "estimated_false_alarm_ratio": 0.0,
+      "missed_track_count": 0,
+      "environment_snr_db": 15.0
+    },
+    "decision": {
+      "mode": "TRACK",
+      "reason": "Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.",
+      "bandwidth_hz": 500000000.0,
+      "pfa": 1e-05,
+      "clutter_power": 0.01,
+      "snr_db": 15.0,
+      "changed": false
+    }
+  },
+  {
+    "metrics": {
+      "detections": 8,
+      "confirmed_tracks": 8,
+      "tentative_tracks": 0,
+      "rejected_detections": 0,
+      "mean_cfar_snr_db": 27.965458444576388,
+      "estimated_false_alarm_ratio": 0.0,
+      "missed_track_count": 0,
+      "environment_snr_db": 15.0
+    },
+    "decision": {
+      "mode": "TRACK",
+      "reason": "Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.",
+      "bandwidth_hz": 500000000.0,
+      "pfa": 1e-05,
+      "clutter_power": 0.01,
+      "snr_db": 15.0,
+      "changed": false
+    }
+  },
+  {
+    "metrics": {
+      "detections": 8,
+      "confirmed_tracks": 8,
+      "tentative_tracks": 0,
+      "rejected_detections": 0,
+      "mean_cfar_snr_db": 29.936599076657274,
+      "estimated_false_alarm_ratio": 0.0,
+      "missed_track_count": 0,
+      "environment_snr_db": 15.0
+    },
+    "decision": {
+      "mode": "TRACK",
+      "reason": "Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.",
+      "bandwidth_hz": 500000000.0,
+      "pfa": 1e-05,
+      "clutter_power": 0.01,
+      "snr_db": 15.0,
+      "changed": false
+    }
+  },
+  {
+    "metrics": {
+      "detections": 8,
+      "confirmed_tracks": 8,
+      "tentative_tracks": 0,
+      "rejected_detections": 0,
+      "mean_cfar_snr_db": 28.73330851577429,
+      "estimated_false_alarm_ratio": 0.0,
+      "missed_track_count": 0,
+      "environment_snr_db": 15.0
+    },
+    "decision": {
+      "mode": "TRACK",
+      "reason": "Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.",
+      "bandwidth_hz": 500000000.0,
+      "pfa": 1e-05,
+      "clutter_power": 0.01,
+      "snr_db": 15.0,
+      "changed": false
+    }
+  },
+  {
+    "metrics": {
+      "detections": 8,
+      "confirmed_tracks": 8,
+      "tentative_tracks": 0,
+      "rejected_detections": 0,
+      "mean_cfar_snr_db": 27.927081744590474,
+      "estimated_false_alarm_ratio": 0.0,
+      "missed_track_count": 0,
+      "environment_snr_db": 15.0
+    },
+    "decision": {
+      "mode": "TRACK",
+      "reason": "Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.",
+      "bandwidth_hz": 500000000.0,
+      "pfa": 1e-05,
+      "clutter_power": 0.01,
+      "snr_db": 15.0,
+      "changed": false
+    }
+  },
+  {
+    "metrics": {
+      "detections": 8,
+      "confirmed_tracks": 8,
+      "tentative_tracks": 0,
+      "rejected_detections": 0,
+      "mean_cfar_snr_db": 27.74365477649578,
+      "estimated_false_alarm_ratio": 0.0,
+      "missed_track_count": 0,
+      "environment_snr_db": 15.0
+    },
+    "decision": {
+      "mode": "TRACK",
+      "reason": "Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.",
+      "bandwidth_hz": 500000000.0,
+      "pfa": 1e-05,
+      "clutter_power": 0.01,
+      "snr_db": 15.0,
+      "changed": false
+    }
+  },
+  {
+    "metrics": {
+      "detections": 8,
+      "confirmed_tracks": 8,
+      "tentative_tracks": 0,
+      "rejected_detections": 0,
+      "mean_cfar_snr_db": 27.866287774240718,
+      "estimated_false_alarm_ratio": 0.0,
+      "missed_track_count": 0,
+      "environment_snr_db": 15.0
+    },
+    "decision": {
+      "mode": "TRACK",
+      "reason": "Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.",
+      "bandwidth_hz": 500000000.0,
+      "pfa": 1e-05,
+      "clutter_power": 0.01,
+      "snr_db": 15.0,
+      "changed": false
+    }
+  },
+  {
+    "metrics": {
+      "detections": 8,
+      "confirmed_tracks": 8,
+      "tentative_tracks": 0,
+      "rejected_detections": 0,
+      "mean_cfar_snr_db": 28.551334559273478,
+      "estimated_false_alarm_ratio": 0.0,
+      "missed_track_count": 0,
+      "environment_snr_db": 15.0
+    },
+    "decision": {
+      "mode": "TRACK",
+      "reason": "Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.",
+      "bandwidth_hz": 500000000.0,
+      "pfa": 1e-05,
+      "clutter_power": 0.01,
+      "snr_db": 15.0,
+      "changed": false
+    }
+  },
+  {
+    "metrics": {
+      "detections": 8,
+      "confirmed_tracks": 8,
+      "tentative_tracks": 0,
+      "rejected_detections": 0,
+      "mean_cfar_snr_db": 27.571502430804685,
+      "estimated_false_alarm_ratio": 0.0,
+      "missed_track_count": 0,
+      "environment_snr_db": 15.0
+    },
+    "decision": {
+      "mode": "TRACK",
+      "reason": "Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.",
+      "bandwidth_hz": 500000000.0,
+      "pfa": 1e-05,
+      "clutter_power": 0.01,
+      "snr_db": 15.0,
+      "changed": false
+    }
+  },
+  {
+    "metrics": {
+      "detections": 8,
+      "confirmed_tracks": 8,
+      "tentative_tracks": 0,
+      "rejected_detections": 0,
+      "mean_cfar_snr_db": 27.963807770744857,
+      "estimated_false_alarm_ratio": 0.0,
+      "missed_track_count": 0,
+      "environment_snr_db": 15.0
+    },
+    "decision": {
+      "mode": "TRACK",
+      "reason": "Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.",
+      "bandwidth_hz": 500000000.0,
+      "pfa": 1e-05,
+      "clutter_power": 0.01,
+      "snr_db": 15.0,
+      "changed": false
+    }
+  },
+  {
+    "metrics": {
+      "detections": 8,
+      "confirmed_tracks": 8,
+      "tentative_tracks": 0,
+      "rejected_detections": 0,
+      "mean_cfar_snr_db": 29.50139238940099,
+      "estimated_false_alarm_ratio": 0.0,
+      "missed_track_count": 0,
+      "environment_snr_db": 15.0
+    },
+    "decision": {
+      "mode": "TRACK",
+      "reason": "Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.",
+      "bandwidth_hz": 500000000.0,
+      "pfa": 1e-05,
+      "clutter_power": 0.01,
+      "snr_db": 15.0,
+      "changed": false
+    }
+  },
+  {
+    "metrics": {
+      "detections": 8,
+      "confirmed_tracks": 8,
+      "tentative_tracks": 0,
+      "rejected_detections": 0,
+      "mean_cfar_snr_db": 28.134732086848654,
+      "estimated_false_alarm_ratio": 0.0,
+      "missed_track_count": 0,
+      "environment_snr_db": 15.0
+    },
+    "decision": {
+      "mode": "TRACK",
+      "reason": "Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.",
+      "bandwidth_hz": 500000000.0,
+      "pfa": 1e-05,
+      "clutter_power": 0.01,
+      "snr_db": 15.0,
+      "changed": false
+    }
+  },
+  {
+    "metrics": {
+      "detections": 8,
+      "confirmed_tracks": 8,
+      "tentative_tracks": 0,
+      "rejected_detections": 0,
+      "mean_cfar_snr_db": 28.43111043174966,
+      "estimated_false_alarm_ratio": 0.0,
+      "missed_track_count": 0,
+      "environment_snr_db": 15.0
+    },
+    "decision": {
+      "mode": "TRACK",
+      "reason": "Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.",
+      "bandwidth_hz": 500000000.0,
+      "pfa": 1e-05,
+      "clutter_power": 0.01,
+      "snr_db": 15.0,
+      "changed": false
+    }
+  },
+  {
+    "metrics": {
+      "detections": 8,
+      "confirmed_tracks": 8,
+      "tentative_tracks": 0,
+      "rejected_detections": 0,
+      "mean_cfar_snr_db": 27.27117764449681,
+      "estimated_false_alarm_ratio": 0.0,
+      "missed_track_count": 0,
+      "environment_snr_db": 15.0
+    },
+    "decision": {
+      "mode": "TRACK",
+      "reason": "Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.",
+      "bandwidth_hz": 500000000.0,
+      "pfa": 1e-05,
+      "clutter_power": 0.01,
+      "snr_db": 15.0,
+      "changed": false
+    }
+  },
+  {
+    "metrics": {
+      "detections": 8,
+      "confirmed_tracks": 8,
+      "tentative_tracks": 0,
+      "rejected_detections": 0,
+      "mean_cfar_snr_db": 28.99444351430664,
+      "estimated_false_alarm_ratio": 0.0,
+      "missed_track_count": 0,
+      "environment_snr_db": 15.0
+    },
+    "decision": {
+      "mode": "TRACK",
+      "reason": "Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.",
+      "bandwidth_hz": 500000000.0,
+      "pfa": 1e-05,
+      "clutter_power": 0.01,
+      "snr_db": 15.0,
+      "changed": false
+    }
+  },
+  {
+    "metrics": {
+      "detections": 8,
+      "confirmed_tracks": 8,
+      "tentative_tracks": 0,
+      "rejected_detections": 0,
+      "mean_cfar_snr_db": 29.551843996782274,
+      "estimated_false_alarm_ratio": 0.0,
+      "missed_track_count": 0,
+      "environment_snr_db": 15.0
+    },
+    "decision": {
+      "mode": "TRACK",
+      "reason": "Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.",
+      "bandwidth_hz": 500000000.0,
+      "pfa": 1e-05,
+      "clutter_power": 0.01,
+      "snr_db": 15.0,
+      "changed": false
+    }
+  },
+  {
+    "metrics": {
+      "detections": 8,
+      "confirmed_tracks": 8,
+      "tentative_tracks": 0,
+      "rejected_detections": 0,
+      "mean_cfar_snr_db": 28.4692861516923,
+      "estimated_false_alarm_ratio": 0.0,
+      "missed_track_count": 0,
+      "environment_snr_db": 15.0
+    },
+    "decision": {
+      "mode": "TRACK",
+      "reason": "Tracks are stable; maintain tracking mode and gradually restore nominal radar settings.",
+      "bandwidth_hz": 500000000.0,
+      "pfa": 1e-05,
+      "clutter_power": 0.01,
+      "snr_db": 15.0,
+      "changed": false
+    }
+  }
+]
